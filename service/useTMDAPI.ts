@@ -157,5 +157,5 @@ class TMDBApi {
     }
 }
 
-export const tmdbApi = new TMDBApi('00954942670c69685ed5795cf0569e17');
+export const tmdbApi = new TMDBApi(process.env.TMD_SERVICE || '');
 export default tmdbApi;
